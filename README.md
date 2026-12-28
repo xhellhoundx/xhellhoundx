@@ -35,7 +35,11 @@ Mi *Portfolio* donde publico artículos, reportes de inteligencia y resolución 
 
 Una herramienta de la Shell para buscar comandos, herramientas de ciberseguridad y ayudas en un índice
 
-#### *Próximamente*: HTTP Scanner
+#### [HTTP Scanner](https://github.com/xhellhoundx/httpscan)
+
+Herramienta de la CLI desarrollada en Python para inspeccionar endpoints HTTP, analiza cabeceras (headers) de respuesta y resuelve registros DNS via Cloudflare DoH.
+
+#### _Próximamente_: LittleSIEM
 
 <br>
 
@@ -57,6 +61,7 @@ Una herramienta de la Shell para buscar comandos, herramientas de ciberseguridad
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-282828?style=flat&logo=tryhackme&logoColor=212C42&labelColor=A81D33&color=282828)
 ![Over The Wire](https://img.shields.io/badge/Over%20The%20Wire-333333?style=flat)
 ![Root-Me](https://img.shields.io/badge/RootMe-282828?style=flat&logo=rootme&logoColor=000000&labelColor=E7E7E7&color=282828)
+![PortSwigger](https://img.shields.io/badge/PortSwigger-2828?style=flat&logo=portswigger&logoColor=FF6633&labelColor=282828&color=282828)
 
 <br>
 
